@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;600&family=Manrope:wght@400;600&family=Oswald:wght@500;600&family=PT+Sans:wght@400;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap");
+
 .switcher { background: var(--night); color: var(--ivory); }
 .switcher .shell { display: flex; flex-wrap: wrap; column-gap: clamp(.85rem, 3vw, 2.8rem); padding-block: .35rem; }
 .switcher a { display: inline-flex; align-items: center; min-height: 2.65rem; border-bottom: 1px solid transparent; }
@@ -114,3 +116,29 @@ html:has(#aviation:target, #equestrian:target) { scroll-behavior: auto; }
   .equestrian-panorama > div { grid-area: 2 / 1; }
   .equestrian-detail img { height: auto; }
 }
+
+.lookbook {
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: Manrope, "Segoe UI", sans-serif;
+}
+.lookbook h1, .lookbook h2, .lookbook h3 { font-weight: 500; }
+.lookbook h1 { letter-spacing: -.05em; }
+
+.atelier {
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "PT Sans", "Segoe UI", sans-serif;
+}
+.atelier h1 { letter-spacing: -.05em; }
+.atelier .equestrian-spread h3 { font-size: clamp(2.4rem, 5.2vw, 5.4rem); }
+
+.catalog {
+  --display: Oswald, "Arial Narrow", sans-serif;
+  --sans: Inter, "Segoe UI", sans-serif;
+}
+.catalog h1, .catalog h2, .catalog .model-text h3 {
+  font-family: var(--display);
+  font-weight: 500;
+  letter-spacing: -.015em;
+  line-height: 1.12;
+}
+.catalog h1 { font-weight: 600; }
